@@ -13,6 +13,8 @@ How much money did we make this year? Can we indentify any seasonality in the sa
 
 Are there any pizzas we should take of the menu, or any promotions we could leverage? 
 
+!(image alt)[https://github.com/faridah-portfolio/ANALYSIS/blob/77e63dfe0301eb7baf67dcc81922e271f839c3ed/Faridah-pizza%20ass%20wahala%2020_11_2025%2011_30_02%20pm.png]
+
 ### Key Insights
 
 Daily Demand: Orders fluctuate significantly, showing inconsistent customer traffic
